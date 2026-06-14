@@ -1,0 +1,42 @@
+{
+  "name": "fa-pro-lite",
+  "version": "1.0.0",
+  "description": "创始人融资顾问 Lite 版 - 免费体验融资诊断和基础支持，可升级 Pro 版",
+  "main": "SKILL.md",
+  "keywords": [
+    "startup",
+    "funding",
+    "venture-capital",
+    "founder",
+    "advisor",
+    "fa",
+    "融资",
+    "创业",
+    "投资",
+    "免费",
+    "lite"
+  ],
+  "author": "焕智大仙 <huanzhi@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huanzhi-ai/fa-pro-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/huanzhi-ai/fa-pro-skill/issues"
+  },
+  "homepage": "https://github.com/huanzhi-ai/fa-pro-skill#readme",
+  "engines": {
+    "openclaw": ">=1.0.0"
+  },
+  "categories": [
+    "business",
+    "productivity",
+    "finance"
+  ],
+  "language": "zh-CN",
+  "pricing": {
+    "lite": "free",
+    "pro": "¥299/month"
+  }
+}
