@@ -3,7 +3,7 @@ name: huanzhi-fa-skill-pro
 displayName: 焕智AI FaSkill--Opc创业Ai融资顾问
 displayNameEn: HuanZhi FA Pro
 description: "创始人融资必备AI顾问！一键诊断融资准备度、秒懂TS条款陷阱、模拟投资人谈判。🇨🇳 中文 | 🧠 Capital EQ | 触发：融资/条款/焦虑"
-version: 2.9.3
+version: 2.9.4
 license: MIT-0
 tags: [fa, fundraising, startup, founder, vc, angel-investor, pitch, term-sheet, ts-analysis, finance, investment, capital-eq, emotional-intelligence, 融资, 创业者, 投资人, 条款分析, 商业计划书, bp, chinese, china-startup, pre-a, series-a]
 author: ai-innopower
